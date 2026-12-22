@@ -1,0 +1,48 @@
+/* .CalcDiv{
+    margin-top : 20px;
+    margin-bottom: 20px;
+}
+
+.CalcHeading{
+    color :brown;
+    background-color:#f4d6b8;
+    padding : 20px;
+    margin : 20px;
+    border-radius: 10px;
+    text-align: center;
+   
+}
+.num1{
+    padding : 5px;
+    margin : 3px;
+    border-radius: 5px;
+    font-size: 15px;
+    
+}
+.num1:focus {
+    border-color: blue;
+    background-color: #f0f8ff;
+    box-shadow: 0 0 5px lightblue;
+}
+.bn {
+    padding: 10px;
+    margin: 3px;
+    margin-top: 20px;
+    background-color: #00695c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.bn:hover{
+     background-color: #004d40;
+}
+.CalcResult{
+    color:brown;
+     text-align: center;
+     width : 100
+ 
+}
+ */
